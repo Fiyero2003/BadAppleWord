@@ -1,0 +1,7 @@
+It works on every video, not just Bad Apple. Black and white videos look best, but any video will show up as ASCII art.
+
+What you need: Word, Python, and ffmpeg. Then run this command: pip install opencv-python pywin32
+
+How to run it: put your own video on your Downloads folder, change the file name inside the script, and run it with Python. Word opens by itself, so don't type in it while it plays.
+
+Tip: if the picture and the music don't line up, change the number after the plus sign on the start line, a little at a time.
